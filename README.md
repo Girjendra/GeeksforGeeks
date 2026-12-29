@@ -1,83 +1,65 @@
-# 🚀 GeekStreak – Daily DSA Consistency Journey
+# 🔥 GeekStreak — Daily GeeksforGeeks Practice
 
-This repository contains my **Problem of the Day (POTD) streak** from **GeeksforGeeks (GFG)**.
+A record of my daily **Problem of the Day (POTD)** practice on [GeeksforGeeks](https://www.geeksforgeeks.org/).
 
-I am consistently solving **at least one DSA problem daily**, focusing on building strong problem-solving skills, improving consistency, and learning different patterns across topics like Arrays, DP, Graphs, Trees, Strings, and more.
-
----
-
-## 📌 What this Repository Includes
-
-- 🧠 Solutions to **daily DSA problems**
-- 💻 Clean and structured **C++ implementations**
-- 📸 Screenshots of **streak progress**
-- 📈 Coverage of multiple DSA topics:
-  - Arrays & Strings
-  - Dynamic Programming
-  - Graphs & Trees
-  - Greedy & Math
-  - Stack, Queue, Recursion, etc.
+This repository documents my problem-solving journey through C++ solutions and screenshots of my daily progress. The goal is to build consistency, strengthen Data Structures and Algorithms fundamentals, and improve my ability to approach problems efficiently.
 
 ---
 
-## 🎯 Goal of this Journey
+## 🎯 Goals
 
-The goal is simple:
+- Solve and understand daily GeeksforGeeks problems.
+- Strengthen problem-solving and analytical thinking.
+- Explore different DSA concepts and approaches.
+- Learn from mistakes and improve solutions over time.
+- Maintain consistency through regular practice.
 
-> **Stay consistent, no matter what.**
+## 📂 Repository Contents
 
-- Solve at least **one problem every day**
-- Focus on **understanding over memorizing**
-- Learn from mistakes and improve gradually
+| File | Description |
+|---|---|
+| `d<number>_<problem_name>.cpp` | C++ solution for a daily problem |
+| `d<number>.png` | Screenshot documenting the corresponding problem or progress |
 
----
+The repository primarily contains C++ implementations and supporting screenshots.
 
-## 💡 Key Learnings
+## 🧠 Topics Covered
 
-- ✅ Consistency beats motivation  
-- ✅ Some days you solve, some days you learn  
-- ✅ Revisiting problems improves understanding  
-- ✅ Optimal thinking matters more than brute force  
-- ✅ Growth is gradual but real  
+My practice includes problems from a variety of DSA areas, including:
 
----
+- Arrays and Strings
+- Searching and Sorting
+- Hashing and Mathematics
+- Recursion and Backtracking
+- Linked Lists
+- Stacks and Queues
+- Trees and Binary Search Trees
+- Graphs
+- Greedy Algorithms
+- Dynamic Programming
+- Bit Manipulation
+- Heaps and other core DSA concepts
 
-## 📊 Streak Highlights
+## 💻 Language and Platform
 
-- 🔥 Maintaining a continuous **daily problem-solving streak**
-- 🧩 Solving problems across multiple difficulty levels
-- 📚 Improving understanding of core DSA concepts
+- **Language:** C++
+- **Problem-solving platform:** GeeksforGeeks
+- **Version control:** Git and GitHub
 
----
+## 🌱 Learning Philosophy
 
-## 🛠️ Tech Stack
+> Consistency is built one problem at a time.
 
-- Language: **C++**
-- Platform: **GeeksforGeeks**
-- Tools: GitHub for tracking progress
+I believe solving a problem is only part of the process. Understanding the underlying approach, analyzing complexity, learning from mistakes, and revisiting concepts are equally important.
 
----
+This repository serves as a record of that continuous learning process.
 
-## 📷 Proof of Work
+## 🚀 The Journey Continues
 
-All screenshots related to the all streak are available in this repository for reference.
+Every problem is an opportunity to learn something new.
 
----
-
-## 🚀 What’s Next?
-
-This is not the end.
-
-> **Day n/365 — The journey continues...**
-
-I will keep solving problems, improving my DSA skills, and pushing consistency further.
-
----
-
-## 🤝 Connect with Me
-
-If you're also on a similar journey, feel free to connect and grow together!
+**One day. One problem. One step forward.**
 
 ---
 
-⭐ If you find this repository helpful or inspiring, consider giving it a star!
+⭐ If you find this repository interesting, feel free to explore it!
